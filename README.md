@@ -10,4 +10,4 @@ Each count includes subsections. Code blocks, comments, front matter, link addre
 
 To build it: `gradle buildPlugin` with Gradle 9 and Java 21. The file appears in `build/distributions`.
 
-Written by Jonathan Naylor with AI help. MIT licence.
+Written by Jonathan Naylor at [The Academic Papers UK](https://www.theacademicpapers.co.uk/), with AI help. MIT licence.
