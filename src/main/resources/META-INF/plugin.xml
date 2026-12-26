@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>io.github.jonathannaylor.section-word-count</id>
   <name>Section Word Count</name>
-  <vendor url="https://github.com/JonathanNaylor">Jonathan Naylor</vendor>
+  <vendor url="https://www.theacademicpapers.co.uk/">The Academic Papers UK</vendor>
 
   <description><![CDATA[
     <p>See how many words each section of a Markdown or LaTeX document has. Useful when a report, paper or dissertation has a word limit for each part.</p>
